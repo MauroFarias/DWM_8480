@@ -1,0 +1,36 @@
+/*
+ * Proyecto: Sistema de Ventas On-line "Craft and Beer" (Caso 10)
+ *
+ * Justificación Arquitectónica:
+ * Esta paleta responde al 'concern' transversal de Accesibilidad.
+ * Se utilizan fondos claros (crema y blanco) con textos casi negros para
+ * garantizar un alto contraste y mejorar la legibilidad (relación de
+ * contraste de 15:1 o más en el texto principal, sobre el mínimo de 4.5:1
+ * que recomienda WCAG AA). Los tonos ámbar y verde lúpulo responden al
+ * contexto del negocio (cerveza artesanal).
+ *
+ * Nota de uso: el ámbar de marca (#C9791F) se usa con TEXTO OSCURO encima
+ * (contraste 5.4:1). Si el botón lleva texto blanco, se usa la variante
+ * oscura del ámbar (#A85F10, contraste 4.9:1).
+ */
+
+:root {
+  /* Colores de Marca */
+  --color-primario: #C9791F;        /* Ámbar cerveza (texto oscuro encima) */
+  --color-primario-oscuro: #A85F10; /* Ámbar oscuro (texto blanco encima) */
+  --color-secundario: #5C6D38;      /* Verde lúpulo */
+
+  /* Colores de Fondo y Superficies */
+  --color-fondo: #F4ECDB;           /* Crema espuma */
+  --color-tarjeta: #FFFFFF;         /* Blanco Puro */
+  --color-cabecera: #1B1512;        /* Negro malta (cabecera y pie de página) */
+
+  /* Colores de Texto */
+  --color-texto-oscuro: #1B1512;    /* Negro malta - Accesibilidad alto contraste */
+  --color-texto-claro: #6B5E50;     /* Café grisáceo - textos secundarios */
+  --color-texto-sobre-oscuro: #F4ECDB; /* Texto sobre cabecera y pie de página */
+
+  /* Colores de Estado */
+  --color-exito: #5C6D38;           /* Verde lúpulo - Feedback positivo */
+  --color-error: #A63D2F;           /* Rojo ladrillo - Feedback negativo */
+}
